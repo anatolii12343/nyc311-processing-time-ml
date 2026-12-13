@@ -1,0 +1,12 @@
+
+pandas
+numpy
+matplotlib
+seaborn
+scikit-learn
+catboost
+optuna
+shap
+lime
+requests
+jupyter
